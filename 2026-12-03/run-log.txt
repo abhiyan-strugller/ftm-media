@@ -1,0 +1,1 @@
+CYCLE 08:00 SHEET_URL https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-03-4d1376ec04.csv  SHA256 4d1376ec0432075d3aa7a2afc4512d09d68c5d495ebfd45d7d5666e6084e1ae3  1card+1reel
