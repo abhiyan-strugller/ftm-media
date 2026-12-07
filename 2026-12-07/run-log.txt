@@ -2,3 +2,4 @@ CYCLE 08:00 SHEET_URL https://raw.githubusercontent.com/abhiyan-strugller/ftm-me
 CYCLE 10:00 SHEET_URL https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-07-e2a5f5cf39.csv  SHA256 e2a5f5cf397ab48820e85a3a729c60cc6e68e08b94445a6c40e9074873be9509  1reel
 CYCLE 12:00 SHEET_URL https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-07-477cdafedd.csv  SHA256 477cdafeddb366029ce1d5088d08cabfcbbfb149c924930bba72969c4f25ef06  1reel
 CYCLE 14:00 SHEET_URL https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-07-9ac6bb159b.csv  SHA256 9ac6bb159b4976d1584db3a33741454d188e3a62b8222642ae01beeebaf42ce3  1card+1reel
+CYCLE 17:00 SHEET_URL https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-07-0c07436227.csv  SHA256 0c07436227f1c3f65bc7560b3566f74b0b62c78186eade70ac8b5e399b4a78b5  1reel
