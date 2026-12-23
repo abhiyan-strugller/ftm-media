@@ -1,1 +1,2 @@
 READY|2026-12-23|10:00|news|retail-sales-november|https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-23-62c7a966e9.csv|https://abhiyan-strugller.github.io/ftm-media/videos/2026-12-23/1000-news-retail-sales-november-48b3a91b.mp4
+READY|2026-12-23|12:00|education|money-printed-part1|https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-23-53f4dbe3e1.csv|https://abhiyan-strugller.github.io/ftm-media/videos/2026-12-23/1200-education-money-printed-part1-cc190585.mp4
