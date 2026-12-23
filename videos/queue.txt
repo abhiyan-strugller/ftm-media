@@ -1,0 +1,1 @@
+READY|2026-12-23|10:00|news|retail-sales-november|https://raw.githubusercontent.com/abhiyan-strugller/ftm-media/main/sheets/2026-12-23-f62f28de87.csv|https://abhiyan-strugller.github.io/ftm-media/videos/2026-12-23/1000-news-retail-sales-november-0a9a62bb.mp4
