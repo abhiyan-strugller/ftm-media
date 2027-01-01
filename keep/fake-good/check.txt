@@ -1,0 +1,1 @@
+/home/user/ftm-studio/video-engine/.venv/bin/python /home/user/ftm-studio/video-engine/.models
