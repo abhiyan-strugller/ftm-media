@@ -1,0 +1,26 @@
+Sat Jan  2 01:46:34 UTC 2027
+adb6330e70d888f3bdf56cd385d820a6781a0a7dabcbe43b180759238435b55d  out/card-chip.mp4
+text area y 9999 0 x 9999 0 | outside: [] 0
+Traceback (most recent call last):
+  File "/home/user/ftm-studio/video-engine/episodes/2027-01-01-card-chip/code/check.py", line 14, in <module>
+    P=[I.point(s,p,a+(b-a)*u)[:2] for u in np.linspace(0,1,9)];m=[(int(x),int(y)) for x,y in P if not(20<x<1060 and 150<y<1570)]
+       ~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/user/ftm-studio/video-engine/episodes/2027-01-01-card-chip/code/interp.py", line 128, in point
+    x,y,z=point0(s,name,t);q=view(s,t)
+          ~~~~~~^^^^^^^^^^
+  File "/home/user/ftm-studio/video-engine/episodes/2027-01-01-card-chip/code/interp.py", line 113, in point0
+    s2,i,j,f=place(s,t);p=info(s2)['pts'][name];return tuple((p[i][k]*(1-f)+p[j][k]*f)*(W,H,1)[k] for k in(0,1,2))
+                          ~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'ringtag'
+frames 2534 identical neighbours 0 []
+jumps [(278, 3.25, 0.41), (882, 10.93, 3.6), (1231, 15.81, 0.99), (1240, 19.43, 2.07), (1721, 2.52, 0.52), (2029, 2.43, 0.5), (2157, 4.79, 1.06), (2171, 3.77, 0.67), (2296, 4.32, 0.94)] 9
+flicker (brightness up-down) [(43, -0.71, 1.07), (132, 2.41, -0.73), (490, 1.03, -1.59), (514, -0.77, 1.63), (668, 10.98, -2.25), (680, 3.81, -2.08), (789, 8.28, -4.08), (824, 5.39, -3.29), (1231, 15.68, -0.66), (1240, 19.13, -2.42), (1791, -0.9, 0.66), (1897, 1.43, -1.96)] 12
+mean change per frame 4.46 max outside cuts 26.51
+LUFS -14.1 true peak -0.7
+stream,h264,1080,1920,yuv420p,30/1,84.466667,6848583
+stream,aac,48000,0/0,84.466000,206583
+format,84.466667,74585180
+
+checked 1522 damaged 0 []
+parakeet script words 230 heard 229 different: [('switched', 'switch'), ('over $4', 'over$4')]
+whisper script words 230 heard 230 different: []
