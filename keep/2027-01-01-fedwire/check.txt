@@ -1,17 +1,17 @@
-Sat Jan  2 06:07:03 UTC 2027
-cd955db27fa21514a72de167ca134314f69a40d5ababf077a6b70dcd23ec347a  out/fedwire.mp4
--rw-r--r-- 1 root root 79012901 Jan  2 06:07 out/fedwire.mp4
+Sat Jan  2 06:22:14 UTC 2027
+a56151e0c9a2c5e6aa5e69188a7bffa1d0662a013f46db7137aa9a67a1add051  out/fedwire.mp4
+-rw-r--r-- 1 root root 79072355 Jan  2 06:22 out/fedwire.mp4
 == words inside the safe area, tags on their part
 text area y 163 1568 x 49 1030 | outside: [] 0
 == picture, loudness, format
 frames 2615 identical neighbours 0 []
-jumps [(454, 4.04, 1.05), (483, 4.69, 1.21), (488, 4.43, 1.28), (490, 4.4, 1.28), (1171, 3.87, 1.03), (1507, 3.87, 0.57), (1764, 4.16, 0.57), (1968, 5.44, 1.01), (1969, 5.14, 1.01), (1970, 4.57, 1.01), (1971, 4.2, 1.06), (2031, 4.01, 0.5), (2287, 5.46, 0.73), (2585, 5.85, 0.85)] 14
-flicker (brightness up-down) [(425, -0.66, 2.34), (439, -1.26, 1.35), (467, -0.73, 1.84), (636, 1.08, -0.64), (806, 1.71, -1.03), (809, -1.31, 0.82), (810, 0.82, -1.95), (820, 1.0, -0.71), (821, -0.71, 0.82), (824, 1.32, -0.63), (825, -0.63, 0.89), (826, 0.89, -0.86), (836, 1.28, -1.15), (839, -0.79, 0.93), (840, 0.93, -1.05), (846, 1.42, -1.05), (858, 0.63, -1.35), (859, -1.35, 0.65), (860, 0.65, -0.97), (861, -0.97, 0.71)] 38
-mean change per frame 3.57 max outside cuts 18.56
+jumps [(454, 4.05, 1.06), (483, 4.69, 1.19), (488, 4.42, 1.27), (490, 4.38, 1.27), (1171, 3.86, 1.04), (1507, 3.87, 0.56), (1764, 4.16, 0.57), (1968, 5.44, 1.01), (1969, 5.14, 1.01), (1970, 4.57, 1.01), (1971, 4.2, 1.07), (2031, 4.01, 0.5), (2231, 3.29, 0.88), (2287, 5.46, 0.73), (2585, 5.86, 0.85)] 15
+flicker (brightness up-down) [(425, -0.66, 2.34), (439, -1.27, 1.36), (467, -0.72, 1.85), (636, 1.08, -0.64), (806, 1.7, -1.02), (809, -1.31, 0.82), (810, 0.82, -1.93), (820, 1.02, -0.71), (821, -0.71, 0.8), (824, 1.32, -0.64), (825, -0.64, 0.89), (826, 0.89, -0.83), (836, 1.29, -1.17), (839, -0.81, 0.93), (840, 0.93, -1.04), (846, 1.4, -1.03), (858, 0.62, -1.35), (859, -1.35, 0.65), (860, 0.65, -0.96), (861, -0.96, 0.71)] 34
+mean change per frame 3.58 max outside cuts 18.57
 LUFS -14.1 true peak -2.8
-stream,h264,1080,1920,yuv420p,30/1,87.166667,6968455
+stream,h264,1080,1920,yuv420p,30/1,87.166667,6973913
 stream,aac,48000,0/0,87.166000,274207
-format,87.166667,79012901
+format,87.166667,79072355
 
 == voice against music
 voice minus music dB 12.0 | effects 13.8 | voice minus everything else 9.8
@@ -22,7 +22,7 @@ voice per 3s [np.float64(-21.0), np.float64(-21.7), np.float64(-22.8), np.float6
 music per 3s [np.float64(-29.2), np.float64(-29.2), np.float64(-33.5), np.float64(-27.9), np.float64(-28.5), np.float64(-38.2), np.float64(-30.7), np.float64(-29.2), np.float64(-32.9), np.float64(-30.2), np.float64(-28.7), np.float64(-27.3), np.float64(-41.5), np.float64(-180.0), np.float64(-40.7), np.float64(-33.1), np.float64(-27.5), np.float64(-30.1), np.float64(-26.3), np.float64(-29.4), np.float64(-29.1), np.float64(-27.7), np.float64(-36.5), np.float64(-29.7), np.float64(-28.5), np.float64(-27.4), np.float64(-30.2), np.float64(-28.1), np.float64(-46.6)]
 sfx per 3s [np.float64(-25.7), np.float64(-30.5), np.float64(-40.8), np.float64(-37.3), np.float64(-35.1), np.float64(-35.5), np.float64(-39.5), np.float64(-36.8), np.float64(-41.6), np.float64(-39.2), np.float64(-37.6), np.float64(-33.5), np.float64(-29.1), np.float64(-32.8), np.float64(-33.2), np.float64(-51.1), np.float64(-28.0), np.float64(-31.0), np.float64(-59.1), np.float64(-53.2), np.float64(-54.3), np.float64(-35.6), np.float64(-31.2), np.float64(-38.7), np.float64(-47.0), np.float64(-37.4), np.float64(-39.8), np.float64(-28.0), np.float64(-30.4)]
 == rendered pictures
-checked 795 damaged 0 []
+checked 853 damaged 0 []
 == speech recognition of the finished film
 parakeet script words 212 heard 212 different: []
 whisper script words 212 heard 212 different: []
